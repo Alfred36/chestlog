@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "id": "chestlog",
@@ -8,17 +9,24 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.chestlog.ChestLogMod"],
-    "client": ["dev.chestlog.client.ChestLogClient"]
+    "main": [
+      "dev.chestlog.ChestLogMod"
+    ],
+    "client": [
+      "dev.chestlog.client.ChestLogClient"
+    ]
   },
   "mixins": [
     "chestlog.mixins.json",
-    { "config": "chestlog.client.mixins.json", "environment": "client" }
+    {
+      "config": "chestlog.client.mixins.json",
+      "environment": "client"
+    }
   ],
   "depends": {
-    "fabricloader": ">=0.16.0",
-    "minecraft": "~1.21.1",
-    "java": ">=21",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
     "fabric-api": "*"
   }
 }
